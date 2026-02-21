@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Uma pergunta importante ❤️</title>
+    <style>
+        body {
+            background-color: #ffdde1;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #d6336c;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            margin: 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .sim {
+            background-color: #28a745;
+            color: white;
+        }
+
+        .nao {
+            background-color: #dc3545;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Eu tenho uma pergunta pra você...</h1>
+    <p>Desde que você apareceu na minha vida, tudo ficou mais leve ❤️</p>
+    <p>Você aceita namorar comigo?</p>
+
+    <button class="sim" onclick="respostaSim()">SIM 💖</button>
+    <button class="nao" onmouseover="fugir(this)">NÃO 😅</button>
+
+    <script>
+        function respostaSim() {
+            alert("Agora oficialmente você é minha namorada ❤️");
+        }
+
+        function fugir(botao) {
+            botao.style.top = Math.random() * window.innerHeight + "px";
+            botao.style.left = Math.random() * window.innerWidth + "px";
+        }
+    </script>
+
+</body>
+</html>
